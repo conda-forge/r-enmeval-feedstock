@@ -1,4 +1,4 @@
-{% set version = "2.0.5.2" %}
+{% set version = "2.0.6" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ENMeval_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ENMeval/ENMeval_{{ version }}.tar.gz
-  sha256: 931a783fcf58bf10e7432b5204e97925538ba057d8ac1c3390b59d4e43e147c7
+  sha256: 4e7c5c920e79d7534354a46f44ddc9245038e3d2db50268a51b5d1843252d226
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
